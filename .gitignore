@@ -7,9 +7,30 @@
 .DS_Store
 **/.DS_Store
 
-# dfx temporary files
-.dfx/
 
 # frontend code
 node_modules/
 dist/
+
+#environments
+.env
+.env.*
+*.key
+*.pem
+*.secret
+secrets.json
+wallet.json
+mnemonic.txt
+private_key.txt
+
+#for motoko
+.dfx/
+dfx.json.bak
+canister_ids.json
+.ic-assets.json
+.ic-assets/
+.ic-cache/
+.moc/
+.mo-doc/
+.wasm
+.did
